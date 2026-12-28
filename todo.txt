@@ -1,0 +1,21 @@
+api
+
+user
+1. get-sp with lat long
+2. request sp with sockets
+3. accept request with sockets
+
+
+sp
+add table for
+4. documents
+5. profile picture upload for user and SP.
+6. messaging system using sockets.
+7. redis for various services
+8. smtp for otp over email to verify and make is_active=True
+9. update mode of driving
+
+
+user booking flow
+
+location -> category -> service -> service Details -> get available providers in 5 km of radius -> select the first -> add to cart -> payment -> booking
